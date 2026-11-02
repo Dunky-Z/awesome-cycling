@@ -98,6 +98,7 @@ For detailed documentation of some websites and tools, please visit [Welcome to 
 - [IGPSPORT2Xingzhe](https://github.com/kvnZero/IGPSPORT2Xingzhe) - IGPSPORT cycling data import tool.
 - [xingzhe-export-gpx](https://github.com/weaming/xingzhe-export-gpx) - Batch export tool for cycling data to GPX format.
 - [GOTOES](https://gotoes.org/) - GPX, FIT, TCX track file editor.
+- [KADALTO](https://kadalto.com/) - Browser-based FIT, GPX, and TCX ride-file tools for inspecting, trimming, merging, and converting supported files, with a visual editor.
 - [FitMerge](https://fitmerge.app/) - Free in-browser tool that merges several FIT, GPX or TCX files into one activity; files stay on your device.
 - [FitFile.app](https://fitfile.app/en) - Free browser-native FIT file toolkit to inspect, repair, combine (split rides & dual-recording merge), trim, overlay, clone, and convert Garmin/Wahoo/Strava `.fit` files to GPX/CSV in 12 languages; core processing runs locally in your browser.
 - [EasyGPS](https://github.com/ZhangKeLiang0627/EasyGPS) - Open-source GPS bike computer based on ESP32S3R8.
