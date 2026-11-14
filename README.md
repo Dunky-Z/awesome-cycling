@@ -104,6 +104,7 @@ For detailed documentation of some websites and tools, please visit [Welcome to 
 - [Velorki](https://velorki.com/) - Open-source bike route planner, turn-by-turn navigation and ride recorder for iPhone, Android and the web; computes routes on the phone with a port of BRouter and works offline once a region is downloaded, no account.
 - [Windy](https://windy.app/) - Weather forecast and wind prediction tool.
 - [FreeAirStations Bike Pumps](https://freeairstations.com/bike-pumps/) - Free, no-login interactive map of public Dero and Saris Fix-It bicycle repair stands and Presta/Schrader air pumps across North America.
+- [Altimeter](https://altitude.hertzmc.com/) - Free browser altimeter: approximate elevation from your phone's GPS in feet or meters, plus total climb and descent for the ride; no sign-up.
 
 ## Equipment & Components
 
