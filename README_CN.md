@@ -84,6 +84,7 @@
 - [netbrain/zwift](https://github.com/netbrain/zwift) - 一个用于在 Linux 系统上运行 Zwift 的 Docker 镜像工具，使用 Wine 模拟 Windows 环境，支持智能骑行台和蓝牙设备连接，配合 Zwift Companion 应用使用。
 - [Source4Zwift](https://source4zwift.com/) - [ :moneybag: ] Zwift 的功能扩展工具，可以在骑行时查看更多的数据。
 - [TrainerRoad](https://www.trainerroad.com/) - [ :cn: :moneybag: ] 室内骑行平台，提供了专业的训练计划和训练数据分析。
+- [AdaptCycling](https://www.adaptcycling.com/) - [ :moneybag: ] AI 骑行教练，根据你的骑行数据（Garmin、Wahoo、Hammerhead、Polar、Suunto、intervals.icu）生成训练计划，并在你缺训、生病或出差时重新安排本周训练。
 - [VeloWorkout](https://veloworkout.com/) - [ :moneybag: ] 室内骑行训练应用，提供结构化训练计划、训练课编辑器和训练数据分析，支持智能骑行台 ERG 模式。可用于浏览器、iPhone 和 Android。
 - [Grimpa](https://www.grimpa.cc/) - [ :moneybag: ] 基于真实 OpenStreetMap 道路与高程数据的 3D 像素风室内骑行应用，支持全球自由骑行、GPX 路线导入、ERG 训练课程以及 Zwift Click/Play/Ride 控制器，提供 Mac、Windows、iOS、Android 和浏览器版本。
 - [Bbiketerra](https://biketerra.com/) - [ :cn: :moneybag: ] 室内虚拟骑行训练网页，可以上传自己的 gpx 路书文献生成三维地形画面，需要连接功率骑行台
