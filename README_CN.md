@@ -97,6 +97,7 @@
 - [SmartScaleConnect](https://github.com/AlexxIT/SmartScaleConnect) - [ :cn: ] 用于在不同生态系统之间同步智能体重秤数据的应用程序，支持 Garmin Connect、Fitbit、Xiaomi（Mi Fitness、Zepp Life）、Home Assistant 等多个平台，可以同步体重、BMI、体脂率、肌肉量等身体成分数据。
 - [garmin-weight-sync](https://github.com/XiaoSiHwang/garmin-weight-sync) - [ :cn: ] 将小米体重秤数据同步到 Garmin Connect 的工具，支持小米运动健康中的体重数据自动同步到 Garmin Connect（支持中国区和国际区），支持 Docker 部署和定时任务。
 - [Pelaris](https://pelaris.io/) - [ :en: ] AI 教练，为骑行、跑步、力量训练和团队运动制定一份周期化训练计划，每周根据完成情况调整，并与 Strava 同步；也可在 ChatGPT 和 Claude 中使用。
+- [Croissant Ride](https://croissantride.com) - 极简的开源室内骑行网页应用：通过 Web Bluetooth 连接 FTMS 智能骑行台和心率带，支持 ERG 结构化训练和导入 .zwo 训练课（[源码](https://github.com/Arthurpfz/croissant-ride)）。
 
 ## 路线与导航工具（Routes & Navigation）
 
