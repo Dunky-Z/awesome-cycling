@@ -63,9 +63,10 @@ For detailed documentation of some websites and tools, please visit [Welcome to 
 - [ZwiftHub](https://zwifthub.com/) - Track Zwift route badges and filter routes by world, map schedule, distance, etc.
 - [Running Page](https://github.com/yihong0618/running_page) - Generate visualization pages for running data with Strava import support.
 - [Sport Graph](https://graph.rnnr.io/) - GitHub-like activity graph.
-
+- [Cycling Data Lab](https://cyclingdatalab.com/) - Tools and calculators to estimate climb times, plan race pacing from GPX or FIT courses, calculate training zones, and view or crop FIT activity files. Includes a [public REST API and MCP server](https://cyclingdatalab.com/docs).
 ## Training & Fitness
 
+- [Calculation Hub Cycling Power Calculator](https://calculation-hub.com/fitness/cycling-power) - Free FTP estimates from 20-minute average power and cycling power-zone calculations; no account required, not a clinical assessment.
 - [BikeLAB](https://bikelab.cn/ai-bike-fitting/) - AI-based bike fitting tool.
 - [GoldenCheetah](https://github.com/goldencheetah/goldencheetah) - Professional open-source training analysis tool.
 - [Montis.icu Coach](https://www.cliveking.net/) - Open-source AI endurance coach based on Intervals.icu, supports ChatGPT App, Claude MCP, Gemini App and Cursor for weekly reports, data quality audits and training analysis.
@@ -75,6 +76,7 @@ For detailed documentation of some websites and tools, please visit [Welcome to 
 - [netbrain/zwift](https://github.com/netbrain/zwift) - Docker image for running Zwift on Linux systems using Wine to emulate Windows environment, supports smart trainers and Bluetooth devices with Zwift Companion app.
 - [Source4Zwift](https://source4zwift.com/) - Zwift functionality extension tool.
 - [TrainerRoad](https://www.trainerroad.com/) - Indoor cycling platform with professional training plans.
+- [VeloWorkout](https://veloworkout.com/) - Indoor cycling app with structured training plans, a workout builder, ERG on a smart trainer, and training analytics. Browser, iPhone and Android.
 - [Bbiketerra](https://biketerra.com/) - Indoor virtual cycling training website.
 - [Indievelo](https://indievelo.com/) - Indoor cycling platform with unique weather system.
 - [Auuki](https://github.com/dvmarinoff/Auuki) - Open-source cycling training tool with ANT+ device support.
@@ -91,15 +93,18 @@ For detailed documentation of some websites and tools, please visit [Welcome to 
 - [IGPSPORT2Xingzhe](https://github.com/kvnZero/IGPSPORT2Xingzhe) - IGPSPORT cycling data import tool.
 - [xingzhe-export-gpx](https://github.com/weaming/xingzhe-export-gpx) - Batch export tool for cycling data to GPX format.
 - [GOTOES](https://gotoes.org/) - GPX, FIT, TCX track file editor.
+- [FitMerge](https://fitmerge.app/) - Free in-browser tool that merges several FIT, GPX or TCX files into one activity; files stay on your device.
 - [EasyGPS](https://github.com/ZhangKeLiang0627/EasyGPS) - Open-source GPS bike computer based on ESP32S3R8.
 - [X-TRACK](https://github.com/FASTSHIFT/X-TRACK) - Open-source GPS bike computer.
 - [BuzzBike](https://github.com/CrisAlva1414/BuzzBike) - Android bike computer whose calorie estimates come with the model used and its error margin; tracks component wear and exports rides to your own endpoint (local-first, no account).
+- [Pedalah](https://pedalah.com/) - Free, no-login cycling route planner for Singapore with loop and hill-climb rides, traffic-light/right-turn avoidance and 34 curated routes with GPX downloads.
 - [Windy](https://windy.app/) - Weather forecast and wind prediction tool.
 
 ## Equipment & Components
 
 - [Compare the Watts](https://compare-the-watts.com/) - Tool for comparing power meter data.
 - [BikeInsights](https://bikeinsights.com) - Comprehensive bicycle information database.
+- [BikeSize](https://bike-size.com/) - Free bicycle selection guides, brand size charts and frame-sizing calculators; educational guidance, not a full bike fit.
 - [BicycleRollingResistance](https://www.bicyclerollingresistance.com/) - Database for bicycle tire rolling resistance, puncture protection, and weight.
 - [GearCalculator](https://gear-calculator.com/) - Calculator for bicycle gear ratios and transmission ratios.
 - [ZwifterBikes](https://zwifterbikes.web.app/) - Database for Zwift in-game bicycle specifications.
