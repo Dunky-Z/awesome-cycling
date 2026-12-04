@@ -98,6 +98,7 @@ For detailed documentation of some websites and tools, please visit [Welcome to 
 - [BuzzBike](https://github.com/CrisAlva1414/BuzzBike) - Android bike computer whose calorie estimates come with the model used and its error margin; tracks component wear and exports rides to your own endpoint (local-first, no account).
 - [Pedalah](https://pedalah.com/) - Free, no-login cycling route planner for Singapore with loop and hill-climb rides, traffic-light/right-turn avoidance and 34 curated routes with GPX downloads.
 - [Windy](https://windy.app/) - Weather forecast and wind prediction tool.
+- [BikeCompanion](https://bikecompanion.app/) - Cycling GPS app and route planner, with navigation, offline maps, and ride tracking
 
 ## Equipment & Components
 
