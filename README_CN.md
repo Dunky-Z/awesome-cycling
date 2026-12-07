@@ -41,6 +41,7 @@
 
 - [Tour Tracker](https://live.thetourtracker.com/) - [ :cn: ] 赛事跟踪工具，提供各大赛事的实时数据以及参赛车队和队员的数据等，目前适配了 Android 和 iOS。Web 版提供了部分功能。
 - [ProCyclingStats](https://www.procyclingstats.com/) - [ :cn: ] 提供了自行车赛事的数据，包括赛程、车队、车手非常全面的数据，PCS 堪称自行车运动数据库。
+- [PelotonResults](https://pelotonresults.com/) - 免费的职业自行车成绩和数据网站，提供赛事、赛段、车手和车队数据、车手对比以及官方 UCI 成绩。
 
 ## Strava 和 Garmin 相关工具（Strava & Garmin Tools）
 
