@@ -36,6 +36,7 @@ For detailed documentation of some websites and tools, please visit [Welcome to 
 
 - [Tour Tracker](https://live.thetourtracker.com/) - Race tracking tool providing real-time data for major races, teams, and riders. Available on Android and iOS, with partial functionality on web version.
 - [ProCyclingStats](https://www.procyclingstats.com/) - Comprehensive database for cycling races, including schedules, teams, and rider statistics.
+- [PelotonResults](https://pelotonresults.com/) - Free pro cycling results and stats: races, stages, riders and teams, rider comparison, and official UCI results.
 
 ## Strava & Garmin Tools
 
