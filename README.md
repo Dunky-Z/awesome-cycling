@@ -80,6 +80,7 @@ For detailed documentation of some websites and tools, please visit [Welcome to 
 - [Bbiketerra](https://biketerra.com/) - Indoor virtual cycling training website.
 - [Indievelo](https://indievelo.com/) - Indoor cycling platform with unique weather system.
 - [Auuki](https://github.com/dvmarinoff/Auuki) - Open-source cycling training tool with ANT+ device support.
+- [Upcycle](https://getupcycle.de/) - iPhone, iPad, Mac and Apple Watch app that turns a non-smart Bluetooth spin bike into a smart trainer: watts, cadence, Apple Watch heart rate, workouts, and an FTMS bridge for Zwift, MyWhoosh and Rouvy. Open source (GPL-3.0), free to try.
 - [RoadCaptain](https://github.com/sandermvanvliet/RoadCaptain) - Build and ride custom routes in Zwift, enhancing your indoor cycling experience.
 - [zwo-editor](https://github.com/breiko83/zwo-editor) - Tool for editing Zwift training courses.
 - [SmartScaleConnect](https://github.com/AlexxIT/SmartScaleConnect) - Application for syncing smart scale data between different ecosystems, supports Garmin Connect, Fitbit, Xiaomi (Mi Fitness, Zepp Life), Home Assistant and more platforms. Can sync weight, BMI, body fat percentage, muscle mass and other body composition data.
