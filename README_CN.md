@@ -68,9 +68,11 @@
 - [ZwiftHub](https://zwifthub.com/) - [ :cn: ] ZwiftHub 可让用于跟踪已经获得的 Zwift 路线徽章。它还提供了一个灵活的界面，用于按世界、地图时间表、距离等过滤路线。
 - [Running Page](https://github.com/yihong0618/running_page) - [ :cn: ] 一个用于生成跑步数据的可视化页面，可以导入 Strava 数据，生成跑步数据的可视化页面。
 - [Sport Graph](https://graph.rnnr.io/) - [ :cn: ] GitHub-运动日历图。
+- [Cycling Data Lab](https://cyclingdatalab.com/) - 骑行工具和计算器，可估算爬坡用时、根据 GPX 或 FIT 赛道文件制定比赛配速计划、计算训练区间，以及查看或裁剪 FIT 活动文件。提供[公开的 REST API 和 MCP 服务器](https://cyclingdatalab.com/docs)。
 
 ## 训练与健康管理（Training & Fitness）
 
+- [Calculation Hub Cycling Power Calculator](https://calculation-hub.com/fitness/cycling-power) - 免费根据20分钟平均功率估算FTP并计算骑行功率区间，无需账号；不是临床评估工具。
 - [BikeLAB 单车实验室](https://bikelab.cn/ai-bike-fitting/) - [ :cn: ] 基于人工智能的 Fitting 工具。
 - [GoldenCheetah](https://github.com/goldencheetah/goldencheetah) - [ :cn: ] 一个极其专业的运动员管理训练分析的开源本地工具，可自定义程度极高，可以自动导入 Strava 等平台的轨迹，还可以连接室内骑行台进行训练。
 - [Montis.icu Coach](https://www.cliveking.net/) - [ :cn: ] 基于 Intervals.icu 的开源 AI 耐力教练，支持 ChatGPT App、Claude MCP、Gemini App 和 Cursor，可生成周报、数据质量审计等训练分析报告。
@@ -81,6 +83,7 @@
 - [Source4Zwift](https://source4zwift.com/) - [ :moneybag: ] Zwift 的功能扩展工具，可以在骑行时查看更多的数据。
 - [TrainerRoad](https://www.trainerroad.com/) - [ :cn: :moneybag: ] 室内骑行平台，提供了专业的训练计划和训练数据分析。
 - [AdaptCycling](https://www.adaptcycling.com/) - [ :moneybag: ] AI 骑行教练，根据你的骑行数据（Garmin、Wahoo、Hammerhead、Polar、Suunto、intervals.icu）生成训练计划，并在你缺训、生病或出差时重新安排本周训练。
+- [VeloWorkout](https://veloworkout.com/) - [ :moneybag: ] 室内骑行训练应用，提供结构化训练计划、训练课编辑器和训练数据分析，支持智能骑行台 ERG 模式。可用于浏览器、iPhone 和 Android。
 - [Bbiketerra](https://biketerra.com/) - [ :cn: :moneybag: ] 室内虚拟骑行训练网页，可以上传自己的 gpx 路书文献生成三维地形画面，需要连接功率骑行台
 - [Indievelo](https://indievelo.com/) - [ :cn: ] 室内骑行平台，有独特的天气系统，风速风向都会影响骑行表现，目前可免费使用。
 - [Auuki](https://github.com/dvmarinoff/Auuki) - [ :cn: ] 一个用于自行车训练的开源工具，可以通过连接 ANT+ 设备进行训练。
@@ -97,15 +100,18 @@
 - [IGPSPORT2Xingzhe](https://github.com/kvnZero/IGPSPORT2Xingzhe) - [ :cn: ] IGPSPORT 骑行数据导入行者工具。
 - [xingzhe-export-gpx](https://github.com/weaming/xingzhe-export-gpx) - [ :cn: ] 将行者骑行数据批量导出为 GPX 格式。
 - [GOTOES](https://gotoes.org/) - [ :cn: ] GPX、FIT、TCX 轨迹文件编辑工具。
+- [FitMerge](https://fitmerge.app/) - 免费的浏览器内工具，把一次骑行、跑步或徒步被拆成的多个 FIT、GPX 或 TCX 文件合并成一个活动；文件不离开你的设备。
 - [EasyGPS](https://github.com/ZhangKeLiang0627/EasyGPS) - 基于 C 语言开发，采用 ESP32S3R8 板的开源 GPS 自行车码表。
 - [X-TRACK](https://github.com/FASTSHIFT/X-TRACK) - 开源 GPS 自行车码表。
 - [BuzzBike](https://github.com/CrisAlva1414/BuzzBike) - Android 骑行码表，卡路里估算附带所用模型与误差范围；追踪零件磨损并把骑行数据推送到你自己的服务（本地优先，无需账号）。
+- [Pedalah](https://pedalah.com/) - [ :en: ] 新加坡（含乌敏岛）免费骑行路线规划，无需登录；可避开红绿灯和右转，支持环线与爬坡路线，提供 34 条精选路线 GPX 下载。
 - [Windy](https://windy.app/) - [ :cn: ] 一个天气预报和风向预测工具，可以查看全球范围内的风向和风速，适合长途骑行前根据风向规划路线。
 
 ## 设备与零配件（Equipment & Components）
 
 - [Compare the Watts](https://compare-the-watts.com/) - [ :cn: ] 一个比较不同功率计数据的工具，可以使用它评估不同功率计的一致性。
 - [BikeInsights](https://bikeinsights.com) - [ :cn: ] 一个数据丰富的自行车信息数据库，可以查询自行车的尺寸、几何、重量等信息。便于对比不同品牌和型号的自行车。
+- [BikeSize](https://bike-size.com/) - 免费的自行车选购指南、品牌尺寸表和车架尺寸计算工具；提供教育性参考，不是完整的专业自行车适配服务。
 - [BicycleRollingResistance](https://www.bicyclerollingresistance.com/) - [ :cn: :moneybag: ] 一个查询自行车轮胎滚阻、防刺、重量等的数据库网站。
 - [GearCalculator](https://gear-calculator.com/) - [ :cn: ] 一个用于计算自行车变速比、齿轮比和传动比的网站。通过输入自行车的齿盘、飞轮齿数、轮胎尺寸等参数，骑行者可以直观地看到不同齿轮组合下的速度、踏频、以及每次踏动的距离。
 - [ZwifterBikes](https://zwifterbikes.web.app/) - [ :cn: ] 一个查询 Zwift 游戏中自行车的数据的网站，可以查询自行车的重量、空气动力学系数等信息。设定个人体能数据后，可以计算出不同自行车在不同地图中的性能表现。
