@@ -64,6 +64,7 @@ For detailed documentation of some websites and tools, please visit [Welcome to 
 - [Running Page](https://github.com/yihong0618/running_page) - Generate visualization pages for running data with Strava import support.
 - [Sport Graph](https://graph.rnnr.io/) - GitHub-like activity graph.
 - [Cycling Data Lab](https://cyclingdatalab.com/) - Tools and calculators to estimate climb times, plan race pacing from GPX or FIT courses, calculate training zones, and view or crop FIT activity files. Includes a [public REST API and MCP server](https://cyclingdatalab.com/docs).
+- [Moje Rute](https://github.com/moje-rute-app/moje-rute) - Open-source PWA GPS route viewer & local GPX heatmap with 3D terrain flyover, ClimbPro climb grading, Explorer tiles without Strava, and optional Google Drive or Docker self-hosted Garmin sync.
 ## Training & Fitness
 
 - [Calculation Hub Cycling Power Calculator](https://calculation-hub.com/fitness/cycling-power) - Free FTP estimates from 20-minute average power and cycling power-zone calculations; no account required, not a clinical assessment.
