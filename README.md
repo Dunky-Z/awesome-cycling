@@ -51,6 +51,7 @@ For detailed documentation of some websites and tools, please visit [Welcome to 
 - [MyWhoosh2Garmin](https://github.com/JayQueue/MyWhoosh2Garmin) - Tool for syncing MyWhoosh data to Garmin Connect.
 - [Strava integration for Home Assistant](https://github.com/craibo/ha_strava) - Tool for syncing Strava data to Home Assistant.
 - [ActivityFix](https://www.activityfix.com/user_cp) - Automatically update Strava activities with custom rules for activity type, gear, title, description, commute flags, and more.
+- [Gymfuse](https://gymfuse.app/) - Auto-sync gym equipment (treadmill, rowing machine, bike) to Strava, Garmin Connect, Zwift, and Apple Health. No manual exports needed.
 
 ## Data Analysis & Visualization
 
