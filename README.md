@@ -77,6 +77,7 @@ For detailed documentation of some websites and tools, please visit [Welcome to 
 - [Source4Zwift](https://source4zwift.com/) - Zwift functionality extension tool.
 - [TrainerRoad](https://www.trainerroad.com/) - Indoor cycling platform with professional training plans.
 - [VeloWorkout](https://veloworkout.com/) - Indoor cycling app with structured training plans, a workout builder, ERG on a smart trainer, and training analytics. Browser, iPhone and Android.
+- [Grimpa](https://www.grimpa.cc/) - 3D pixel-art indoor cycling simulator on real OpenStreetMap roads, with Free Roam anywhere on Earth, GPX route import, ERG workouts, and Zwift Click/Play/Ride support. Mac, Windows, iOS, Android, and browsers.
 - [Bbiketerra](https://biketerra.com/) - Indoor virtual cycling training website.
 - [Indievelo](https://indievelo.com/) - Indoor cycling platform with unique weather system.
 - [Auuki](https://github.com/dvmarinoff/Auuki) - Open-source cycling training tool with ANT+ device support.
