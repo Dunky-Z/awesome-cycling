@@ -53,6 +53,7 @@ For detailed documentation of some websites and tools, please visit [Welcome to 
 - [Strava integration for Home Assistant](https://github.com/craibo/ha_strava) - Tool for syncing Strava data to Home Assistant.
 - [ActivityFix](https://www.activityfix.com/user_cp) - Automatically update Strava activities with custom rules for activity type, gear, title, description, commute flags, and more.
 - [Gymfuse](https://gymfuse.app/) - Desktop app that auto-syncs gym equipment (treadmill, rowing machine, bike) via Bluetooth/ANT+ to Strava, Garmin Connect, Zwift, and Apple Health. No manual exports needed.
+- [FileForge](https://beingrealfrank.github.io/fileforge/fit-to-gpx/) - In-browser FIT file repair and FIT/TCX to GPX conversion or merge; files never leave your device (free daily allowance, paid packs).
 
 ## Data Analysis & Visualization
 
