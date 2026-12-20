@@ -101,6 +101,7 @@ For detailed documentation of some websites and tools, please visit [Welcome to 
 - [Pedalah](https://pedalah.com/) - Free, no-login cycling route planner for Singapore with loop and hill-climb rides, traffic-light/right-turn avoidance and 34 curated routes with GPX downloads.
 - [Velorki](https://velorki.com/) - Open-source bike route planner, turn-by-turn navigation and ride recorder for iPhone, Android and the web; computes routes on the phone with a port of BRouter and works offline once a region is downloaded, no account.
 - [Windy](https://windy.app/) - Weather forecast and wind prediction tool.
+- [FreeAirStations Bike Pumps](https://freeairstations.com/bike-pumps/) - Free, no-login interactive map of public Dero and Saris Fix-It bicycle repair stands and Presta/Schrader air pumps across North America.
 
 ## Equipment & Components
 

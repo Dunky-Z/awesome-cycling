@@ -108,6 +108,7 @@
 - [Pedalah](https://pedalah.com/) - [ :en: ] 新加坡（含乌敏岛）免费骑行路线规划，无需登录；可避开红绿灯和右转，支持环线与爬坡路线，提供 34 条精选路线 GPX 下载。
 - [Velorki](https://velorki.com/) - [ :en: ] 开源骑行路线规划、逐向导航与骑行记录应用，支持 iPhone、Android 和网页；基于 BRouter 移植版在手机上计算路线，下载区域后可离线使用，无需账号。
 - [Windy](https://windy.app/) - [ :cn: ] 一个天气预报和风向预测工具，可以查看全球范围内的风向和风速，适合长途骑行前根据风向规划路线。
+- [FreeAirStations Bike Pumps](https://freeairstations.com/bike-pumps/) - [ :en: ] 北美免费公共自行车打气筒（兼容法嘴/美嘴）与路边自助维修工具站交互式地图，无需注册登录。
 
 ## 设备与零配件（Equipment & Components）
 
