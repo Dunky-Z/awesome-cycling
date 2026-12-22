@@ -81,6 +81,7 @@ For detailed documentation of some websites and tools, please visit [Welcome to 
 - [Indievelo](https://indievelo.com/) - Indoor cycling platform with unique weather system.
 - [Auuki](https://github.com/dvmarinoff/Auuki) - Open-source cycling training tool with ANT+ device support.
 - [RoadCaptain](https://github.com/sandermvanvliet/RoadCaptain) - Build and ride custom routes in Zwift, enhancing your indoor cycling experience.
+- [ZIDEKICK](https://github.com/zidekick/zidekick) - Open-source bike computer for Zwift that shows ride data, a navigation map and your own routes on a phone or tablet.
 - [zwo-editor](https://github.com/breiko83/zwo-editor) - Tool for editing Zwift training courses.
 - [SmartScaleConnect](https://github.com/AlexxIT/SmartScaleConnect) - Application for syncing smart scale data between different ecosystems, supports Garmin Connect, Fitbit, Xiaomi (Mi Fitness, Zepp Life), Home Assistant and more platforms. Can sync weight, BMI, body fat percentage, muscle mass and other body composition data.
 - [garmin-weight-sync](https://github.com/XiaoSiHwang/garmin-weight-sync) - Tool for syncing Xiaomi smart scale data to Garmin Connect, automatically syncs weight data from Mi Fitness to Garmin Connect (supports both CN and COM domains), supports Docker deployment and scheduled tasks.
