@@ -74,6 +74,7 @@
 
 - [Calculation Hub Cycling Power Calculator](https://calculation-hub.com/fitness/cycling-power) - 免费根据20分钟平均功率估算FTP并计算骑行功率区间，无需账号；不是临床评估工具。
 - [BikeLAB 单车实验室](https://bikelab.cn/ai-bike-fitting/) - [ :cn: ] 基于人工智能的 Fitting 工具。
+- [BikeSight](https://bikesight.app/) - [ :moneybag: ] 用手机在骑行台上拍摄的视频检查 Fitting：在浏览器中测量膝、髋、背和肘部角度，视频不会上传。基础检查免费，完整报告付费，界面为英文。
 - [GoldenCheetah](https://github.com/goldencheetah/goldencheetah) - [ :cn: ] 一个极其专业的运动员管理训练分析的开源本地工具，可自定义程度极高，可以自动导入 Strava 等平台的轨迹，还可以连接室内骑行台进行训练。
 - [Montis.icu Coach](https://www.cliveking.net/) - [ :cn: ] 基于 Intervals.icu 的开源 AI 耐力教练，支持 ChatGPT App、Claude MCP、Gemini App 和 Cursor，可生成周报、数据质量审计等训练分析报告。
 - [Zwift](https://www.zwift.com/) - [ :cn: :moneybag: ] 室内骑行平台，可以通过连接智能骑行台进行训练，提供了虚拟世界的骑行体验。
