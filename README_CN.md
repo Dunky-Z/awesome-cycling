@@ -104,6 +104,7 @@
 - [X-TRACK](https://github.com/FASTSHIFT/X-TRACK) - 开源 GPS 自行车码表。
 - [BuzzBike](https://github.com/CrisAlva1414/BuzzBike) - Android 骑行码表，卡路里估算附带所用模型与误差范围；追踪零件磨损并把骑行数据推送到你自己的服务（本地优先，无需账号）。
 - [Pedalah](https://pedalah.com/) - [ :en: ] 新加坡（含乌敏岛）免费骑行路线规划，无需登录；可避开红绿灯和右转，支持环线与爬坡路线，提供 34 条精选路线 GPX 下载。
+- [Velorki](https://velorki.com/) - [ :en: ] 开源骑行路线规划、逐向导航与骑行记录应用，支持 iPhone、Android 和网页；基于 BRouter 移植版在手机上计算路线，下载区域后可离线使用，无需账号。
 - [Windy](https://windy.app/) - [ :cn: ] 一个天气预报和风向预测工具，可以查看全球范围内的风向和风速，适合长途骑行前根据风向规划路线。
 
 ## 设备与零配件（Equipment & Components）
