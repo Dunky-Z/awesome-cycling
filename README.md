@@ -68,6 +68,7 @@ For detailed documentation of some websites and tools, please visit [Welcome to 
 
 - [Calculation Hub Cycling Power Calculator](https://calculation-hub.com/fitness/cycling-power) - Free FTP estimates from 20-minute average power and cycling power-zone calculations; no account required, not a clinical assessment.
 - [BikeLAB](https://bikelab.cn/ai-bike-fitting/) - AI-based bike fitting tool.
+- [BikeSight](https://bikesight.app/) - Bike fit check from a phone video on an indoor trainer: measures knee, hip, back and elbow angles in the browser, the video is not uploaded. Free fit check, paid full report.
 - [GoldenCheetah](https://github.com/goldencheetah/goldencheetah) - Professional open-source training analysis tool.
 - [Montis.icu Coach](https://www.cliveking.net/) - Open-source AI endurance coach based on Intervals.icu, supports ChatGPT App, Claude MCP, Gemini App and Cursor for weekly reports, data quality audits and training analysis.
 - [Zwift](https://www.zwift.com/) - Indoor cycling platform with virtual world experience.
