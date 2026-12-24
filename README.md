@@ -117,6 +117,7 @@ For detailed documentation of some websites and tools, please visit [Welcome to 
 - [Windy](https://windy.app/) - Weather forecast and wind prediction tool.
 - [FreeAirStations Bike Pumps](https://freeairstations.com/bike-pumps/) - Free, no-login interactive map of public Dero and Saris Fix-It bicycle repair stands and Presta/Schrader air pumps across North America.
 - [Altimeter](https://altitude.hertzmc.com/) - Free browser altimeter: approximate elevation from your phone's GPS in feet or meters, plus total climb and descent for the ride; no sign-up.
+- [Biking Network GPX Editor](https://biking.network/gpx-editor/) - Free, no-login bike route planner and GPX, TCX and FIT editor with bike path, surface and popularity maps.
 
 ## Equipment & Components
 
