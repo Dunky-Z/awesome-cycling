@@ -72,6 +72,7 @@ For detailed documentation of some websites and tools, please visit [Welcome to 
 
 - [Calculation Hub Cycling Power Calculator](https://calculation-hub.com/fitness/cycling-power) - Free FTP estimates from 20-minute average power and cycling power-zone calculations; no account required, not a clinical assessment.
 - [BikeLAB](https://bikelab.cn/ai-bike-fitting/) - AI-based bike fitting tool.
+- [Endurance Hunters](https://endurance-hunters.ru/en/workouts) - Open-source training diary with downloadable indoor cycling workouts in ZWO and MRC formats.
 - [BikeSight](https://bikesight.app/) - Bike fit check from a phone video on an indoor trainer: measures knee, hip, back and elbow angles in the browser, the video is not uploaded. Free fit check, paid full report.
 - [GoldenCheetah](https://github.com/goldencheetah/goldencheetah) - Professional open-source training analysis tool.
 - [EffortSignal](https://effortsignal.com/) - Create adaptive training plans, build structured workouts, and track training load. Explore in-depth analytics for power, heart rate, and intervals. Compare rides on the same route to see where you gained or lost time.
