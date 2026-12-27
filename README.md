@@ -104,6 +104,7 @@ For detailed documentation of some websites and tools, please visit [Welcome to 
 - [Pedalah](https://pedalah.com/) - Free, no-login cycling route planner for Singapore with loop and hill-climb rides, traffic-light/right-turn avoidance and 34 curated routes with GPX downloads.
 - [Top Tube Sticker](https://race.vfworks.com/en/top-tube-sticker) - Print an elevation strip for your top tube from a GPX, FIT or TCX file, with climbs, feed zones and cut-offs at actual size. The file stays in your browser.
 - [Velorki](https://velorki.com/) - Open-source bike route planner, turn-by-turn navigation and ride recorder for iPhone, Android and the web; computes routes on the phone with a port of BRouter and works offline once a region is downloaded, no account.
+- [Routes.pl](https://www.routes.pl/) - Free cycling route finder for Poland (in Polish) with 39,000+ routes, filters for forest shade, surface and traffic, elevation profiles and GPX downloads without an account.
 - [Windy](https://windy.app/) - Weather forecast and wind prediction tool.
 - [FreeAirStations Bike Pumps](https://freeairstations.com/bike-pumps/) - Free, no-login interactive map of public Dero and Saris Fix-It bicycle repair stands and Presta/Schrader air pumps across North America.
 - [Altimeter](https://altitude.hertzmc.com/) - Free browser altimeter: approximate elevation from your phone's GPS in feet or meters, plus total climb and descent for the ride; no sign-up.
