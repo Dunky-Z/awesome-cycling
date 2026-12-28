@@ -98,6 +98,7 @@
 - [Auuki](https://github.com/dvmarinoff/Auuki) - [ :cn: ] 一个用于自行车训练的开源工具，可以通过连接 ANT+ 设备进行训练。
 - [Upcycle](https://getupcycle.de/) - [ :en: ] iPhone、iPad、Mac 和 Apple Watch 应用，可将非智能蓝牙动感单车变成智能骑行台：支持功率、踏频、Apple Watch 心率和训练课程，并通过 FTMS 桥接 Zwift、MyWhoosh 和 Rouvy。开源（GPL-3.0），可免费试用。
 - [RoadCaptain](https://github.com/sandermvanvliet/RoadCaptain) - [ :cn: ] 在 Zwift 中构建和骑行自定义路线，提升您的室内骑行体验。
+- [ZIDEKICK](https://github.com/zidekick/zidekick) - 开源 Zwift 码表，可在手机或平板上显示骑行数据、导航地图和自有路线。
 - [zwo-editor](https://github.com/breiko83/zwo-editor) - [ :cn: ] 一个用于编辑 Zwift 训练课程的工具。
 - [BikeControl](https://github.com/jonasbark/swiftcontrol) - [ :cn: :moneybag: ] 原名 SwiftControl，使用 Zwift Click、Zwift Play、Shimano Di2 等控制器在任何训练应用中实现虚拟换挡、转向导航、调整训练强度等功能，支持 MyWhoosh、Zwift、Rouvy 等多个平台。
 - [SmartScaleConnect](https://github.com/AlexxIT/SmartScaleConnect) - [ :cn: ] 用于在不同生态系统之间同步智能体重秤数据的应用程序，支持 Garmin Connect、Fitbit、Xiaomi（Mi Fitness、Zepp Life）、Home Assistant 等多个平台，可以同步体重、BMI、体脂率、肌肉量等身体成分数据。
