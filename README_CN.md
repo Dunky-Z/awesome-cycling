@@ -71,6 +71,7 @@
 - [Running Page](https://github.com/yihong0618/running_page) - [ :cn: ] 一个用于生成跑步数据的可视化页面，可以导入 Strava 数据，生成跑步数据的可视化页面。
 - [Sport Graph](https://graph.rnnr.io/) - [ :cn: ] GitHub-运动日历图。
 - [Cycling Data Lab](https://cyclingdatalab.com/) - 骑行工具和计算器，可估算爬坡用时、根据 GPX 或 FIT 赛道文件制定比赛配速计划、计算训练区间，以及查看或裁剪 FIT 活动文件。提供[公开的 REST API 和 MCP 服务器](https://cyclingdatalab.com/docs)。
+- [Moje Rute](https://github.com/moje-rute-app/moje-rute) - [ :en: ] 开源 PWA GPS 路线查看器和本地 GPX 热力图，支持 3D 地形飞越、ClimbPro 爬坡分级、无需 Strava 的 Explorer 底图，以及可选的 Google Drive 或 Docker 自托管 Garmin 同步。
 
 ## 训练与健康管理（Training & Fitness）
 
