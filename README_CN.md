@@ -124,6 +124,7 @@
 - [Windy](https://windy.app/) - [ :cn: ] 一个天气预报和风向预测工具，可以查看全球范围内的风向和风速，适合长途骑行前根据风向规划路线。
 - [FreeAirStations Bike Pumps](https://freeairstations.com/bike-pumps/) - [ :en: ] 北美免费公共自行车打气筒（兼容法嘴/美嘴）与路边自助维修工具站交互式地图，无需注册登录。
 - [Altimeter](https://altitude.hertzmc.com/) - [ :en: ] 免费的浏览器海拔表：用手机 GPS 显示大致海拔（英尺或米），并统计本次骑行的累计爬升和下降；无需注册。
+- [Biking Network GPX Editor](https://biking.network/gpx-editor/) - [ :en: ] 免费的骑行路线规划工具，无需登录，可编辑 GPX、TCX 和 FIT，并提供自行车道、路面和热门程度地图。
 
 ## 设备与零配件（Equipment & Components）
 
