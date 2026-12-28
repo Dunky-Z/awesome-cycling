@@ -58,6 +58,7 @@
 - [Strava integration for Home Assistant](https://github.com/craibo/ha_strava) - [ :cn: ] 一个用于将 Strava 数据集成到 Home Assistant 的工具。
 - [ActivityFix](https://www.activityfix.com/user_cp) - [ :cn: ] 根据自定义规则自动更新 Strava 活动，可设置活动类型、装备、标题、描述、通勤标记等。
 - [Gymfuse](https://gymfuse.app/) - [ :en: ] 桌面应用，通过 Bluetooth/ANT+ 自动将健身器材（跑步机、划船机、单车）同步到 Strava、Garmin Connect、Zwift 和 Apple Health，无需手动导出。
+- [FileForge](https://beingrealfrank.github.io/fileforge/fit-to-gpx/) - [ :en: :moneybag: ] 浏览器内修复 FIT 文件，并将 FIT/TCX 转为 GPX 或合并；文件不离开设备（每日有免费额度，另有付费包）。
 
 ## 数据分析与可视化（Data Analysis & Visualization）
 
