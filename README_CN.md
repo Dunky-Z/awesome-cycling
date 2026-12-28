@@ -111,6 +111,7 @@
 - [Pedalah](https://pedalah.com/) - [ :en: ] 新加坡（含乌敏岛）免费骑行路线规划，无需登录；可避开红绿灯和右转，支持环线与爬坡路线，提供 34 条精选路线 GPX 下载。
 - [Top Tube Sticker](https://race.vfworks.com/en/top-tube-sticker) - [ :en: ] 根据 GPX、FIT 或 TCX 文件打印贴在上管的海拔条，标出爬坡、补给点和关门时间，按实际尺寸打印；文件只在浏览器中处理。
 - [Velorki](https://velorki.com/) - [ :en: ] 开源骑行路线规划、逐向导航与骑行记录应用，支持 iPhone、Android 和网页；基于 BRouter 移植版在手机上计算路线，下载区域后可离线使用，无需账号。
+- [Routes.pl](https://www.routes.pl/) - 免费的波兰骑行路线查找网站（波兰语界面），收录 39,000 多条路线，可按林荫、路面和车流量筛选，提供海拔剖面图，无需注册即可下载 GPX。
 - [Windy](https://windy.app/) - [ :cn: ] 一个天气预报和风向预测工具，可以查看全球范围内的风向和风速，适合长途骑行前根据风向规划路线。
 - [FreeAirStations Bike Pumps](https://freeairstations.com/bike-pumps/) - [ :en: ] 北美免费公共自行车打气筒（兼容法嘴/美嘴）与路边自助维修工具站交互式地图，无需注册登录。
 - [Altimeter](https://altitude.hertzmc.com/) - [ :en: ] 免费的浏览器海拔表：用手机 GPS 显示大致海拔（英尺或米），并统计本次骑行的累计爬升和下降；无需注册。
