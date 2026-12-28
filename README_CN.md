@@ -105,6 +105,7 @@
 - [IGPSPORT2Xingzhe](https://github.com/kvnZero/IGPSPORT2Xingzhe) - [ :cn: ] IGPSPORT 骑行数据导入行者工具。
 - [xingzhe-export-gpx](https://github.com/weaming/xingzhe-export-gpx) - [ :cn: ] 将行者骑行数据批量导出为 GPX 格式。
 - [GOTOES](https://gotoes.org/) - [ :cn: ] GPX、FIT、TCX 轨迹文件编辑工具。
+- [KADALTO](https://kadalto.com/) - [ :en: ] 基于浏览器的 FIT、GPX 和 TCX 骑行文件工具，可查看、裁剪、合并和转换支持的文件，并提供可视化编辑器。
 - [FitMerge](https://fitmerge.app/) - 免费的浏览器内工具，把一次骑行、跑步或徒步被拆成的多个 FIT、GPX 或 TCX 文件合并成一个活动；文件不离开你的设备。
 - [FitFile.app](https://fitfile.app/zh) - [ :cn: ] 免费的浏览器端 FIT 文件全能工具箱，支持本地查看、修复损坏文件、合并/双录融合、裁切、多轨迹叠加对比、仿制及转 GPX/CSV，支持 12 种语言，核心处理在浏览器本地完成。
 - [EasyGPS](https://github.com/ZhangKeLiang0627/EasyGPS) - 基于 C 语言开发，采用 ESP32S3R8 板的开源 GPS 自行车码表。
