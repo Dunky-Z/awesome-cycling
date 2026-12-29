@@ -131,6 +131,7 @@
 
 ## 设备与零配件（Equipment & Components）
 
+- [BikePartCheck](https://bikepartcheck.com/identify/) - [ :en: ] 按旧来令片的宽度和高度筛选自行车碟刹片，提供可打印的测量清单。仅凭尺寸不能确认适配。
 - [Compare the Watts](https://compare-the-watts.com/) - [ :cn: ] 一个比较不同功率计数据的工具，可以使用它评估不同功率计的一致性。
 - [BikeInsights](https://bikeinsights.com) - [ :cn: ] 一个数据丰富的自行车信息数据库，可以查询自行车的尺寸、几何、重量等信息。便于对比不同品牌和型号的自行车。
 - [BikeSize](https://bike-size.com/) - 免费的自行车选购指南、品牌尺寸表和车架尺寸计算工具；提供教育性参考，不是完整的专业自行车适配服务。

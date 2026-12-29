@@ -124,6 +124,7 @@ For detailed documentation of some websites and tools, please visit [Welcome to 
 
 ## Equipment & Components
 
+- [BikePartCheck](https://bikepartcheck.com/identify/) - Shortlist bicycle disc brake pads by width and height, with a printable measurement checklist. Size alone cannot confirm fit.
 - [Compare the Watts](https://compare-the-watts.com/) - Tool for comparing power meter data.
 - [BikeInsights](https://bikeinsights.com) - Comprehensive bicycle information database.
 - [BikeSize](https://bike-size.com/) - Free bicycle selection guides, brand size charts and frame-sizing calculators; educational guidance, not a full bike fit.
