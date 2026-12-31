@@ -59,6 +59,7 @@
 - [ActivityFix](https://www.activityfix.com/user_cp) - [ :cn: ] 根据自定义规则自动更新 Strava 活动，可设置活动类型、装备、标题、描述、通勤标记等。
 - [Gymfuse](https://gymfuse.app/) - [ :en: ] 桌面应用，通过 Bluetooth/ANT+ 自动将健身器材（跑步机、划船机、单车）同步到 Strava、Garmin Connect、Zwift 和 Apple Health，无需手动导出。
 - [FileForge](https://beingrealfrank.github.io/fileforge/fit-to-gpx/) - [ :en: :moneybag: ] 浏览器内修复 FIT 文件，并将 FIT/TCX 转为 GPX 或合并；文件不离开设备（每日有免费额度，另有付费包）。
+- [FIT File Repair](https://fitfilerepair.com/zh) - 码表断电导致 FIT 文件没录完时，可在浏览器里查看保留下来的骑行记录，核对估算的分圈数据，再下载部分恢复的副本。
 
 ## 数据分析与可视化（Data Analysis & Visualization）
 

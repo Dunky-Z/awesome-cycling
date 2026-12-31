@@ -54,6 +54,7 @@ For detailed documentation of some websites and tools, please visit [Welcome to 
 - [ActivityFix](https://www.activityfix.com/user_cp) - Automatically update Strava activities with custom rules for activity type, gear, title, description, commute flags, and more.
 - [Gymfuse](https://gymfuse.app/) - Desktop app that auto-syncs gym equipment (treadmill, rowing machine, bike) via Bluetooth/ANT+ to Strava, Garmin Connect, Zwift, and Apple Health. No manual exports needed.
 - [FileForge](https://beingrealfrank.github.io/fileforge/fit-to-gpx/) - In-browser FIT file repair and FIT/TCX to GPX conversion or merge; files never leave your device (free daily allowance, paid packs).
+- [FIT File Repair](https://fitfilerepair.com/) - Recover recorded points from a truncated FIT file in your browser and review estimated lap totals before saving a partial copy.
 
 ## Data Analysis & Visualization
 
