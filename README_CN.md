@@ -84,6 +84,7 @@
 - [EffortSignal](https://effortsignal.com/) - 制定自适应训练计划，设计结构化训练课，跟踪训练负荷。深入分析功率、心率和间歇训练数据。对比同一路线上的骑行记录，查看在哪些路段节省或损失了时间。
 - [Montis.icu Coach](https://www.cliveking.net/) - [ :cn: ] 基于 Intervals.icu 的开源 AI 耐力教练，支持 ChatGPT App、Claude MCP、Gemini App 和 Cursor，可生成周报、数据质量审计等训练分析报告。
 - [Zwift](https://www.zwift.com/) - [ :cn: :moneybag: ] 室内骑行平台，可以通过连接智能骑行台进行训练，提供了虚拟世界的骑行体验。
+- [RideGPX](https://ridegpx.app/) - [ :moneybag: ] 将自己的 GPX 路线导入室内骑行，在 3D 场景中使用兼容的智能骑行台，或手动调节单车阻力。核心骑行免费，可选内购。
 - [ZwiftOffline](https://github.com/zoffline/zwift-offline) - 离线版 Zwift，社区自制的 Zwift 的 server 端，可以在没有网络的情况下进行 Zwift 课程或路线训练，多平台支持。
 - [Zoffline-CN-Tool](https://github.com/kanhao100/zoffline-cn-tool)  - [ :cn: ] Zoffline-CN-Tool 是一个用于管理和切换 Zwift 官方服务器与社区服务器的图形化工具。它提供了一个简单的界面来帮助用户完成 Zoffline 社区服 在大陆地区特殊网络环境的相关的配置任务 [ 本地反代 + 自签证书 ]。
 - [netbrain/zwift](https://github.com/netbrain/zwift) - 一个用于在 Linux 系统上运行 Zwift 的 Docker 镜像工具，使用 Wine 模拟 Windows 环境，支持智能骑行台和蓝牙设备连接，配合 Zwift Companion 应用使用。

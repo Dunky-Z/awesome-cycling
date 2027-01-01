@@ -78,6 +78,7 @@ For detailed documentation of some websites and tools, please visit [Welcome to 
 - [EffortSignal](https://effortsignal.com/) - Create adaptive training plans, build structured workouts, and track training load. Explore in-depth analytics for power, heart rate, and intervals. Compare rides on the same route to see where you gained or lost time.
 - [Montis.icu Coach](https://www.cliveking.net/) - Open-source AI endurance coach based on Intervals.icu, supports ChatGPT App, Claude MCP, Gemini App and Cursor for weekly reports, data quality audits and training analysis.
 - [Zwift](https://www.zwift.com/) - Indoor cycling platform with virtual world experience.
+- [RideGPX](https://ridegpx.app/) - Ride your own GPX routes indoors in stylized 3D scenery, with a compatible smart trainer or manual resistance. Free core with optional upgrades.
 - [ZwiftOffline](https://github.com/zoffline/zwift-offline) - Offline version of Zwift for training without internet connection.
 - [Zoffline-CN-Tool](https://github.com/kanhao100/zoffline-cn-tool) - GUI tool for managing Zwift official and community servers.
 - [netbrain/zwift](https://github.com/netbrain/zwift) - Docker image for running Zwift on Linux systems using Wine to emulate Windows environment, supports smart trainers and Bluetooth devices with Zwift Companion app.
